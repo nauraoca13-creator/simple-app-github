@@ -1,0 +1,5 @@
+services:
+  webserver:
+    image: ghcr.io/nauraoca13-creator/nginx-nauraajisaputri
+    ports:
+      - "8080:80"
